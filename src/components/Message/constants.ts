@@ -1,0 +1,1 @@
+export const MESSAGE_POPUP_LONG_PRESS_DELAY = 150;

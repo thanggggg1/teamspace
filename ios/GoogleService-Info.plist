@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>956978629136-nffjfakftvajibecjdsc1u3mr4lbi038.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.956978629136-nffjfakftvajibecjdsc1u3mr4lbi038</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCrWXN89nkxeg1qFMfsieY2Ttl2O-Gdrno</string>
+	<key>GCM_SENDER_ID</key>
+	<string>956978629136</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>space.team.message</string>
+	<key>PROJECT_ID</key>
+	<string>success-dev-tech</string>
+	<key>STORAGE_BUCKET</key>
+	<string>success-dev-tech.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:956978629136:ios:2224b7776c40e34cf9d895</string>
+	<key>DATABASE_URL</key>
+	<string>https://success-dev-tech-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+</dict>
+</plist>

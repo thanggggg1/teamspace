@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "956978629136",
+    "firebase_url": "https://success-dev-tech-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "success-dev-tech",
+    "storage_bucket": "success-dev-tech.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956978629136:android:f8d183dd68f0fad6f9d895",
+        "android_client_info": {
+          "package_name": "space.team.message"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "956978629136-enujbkjc3dfcq38hl5qpn703d5iebknq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDIxLaKhBp7pKoZ-QX5yUO6ow1PayRnps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "956978629136-enujbkjc3dfcq38hl5qpn703d5iebknq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "956978629136-nffjfakftvajibecjdsc1u3mr4lbi038.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "space.team.message"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

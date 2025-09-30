@@ -1,0 +1,25 @@
+{
+  "policy": {
+    "all_policies": "All policies",
+    "pending_approval": "Pending approval",
+    "need_attestation": "Need attestation",
+    "followings": "Followings",
+    "home": "Home",
+    "main_information": "Main information",
+    "other_information": "Other information",
+    "overview": "Overview",
+    "attachments": "Attachments",
+    "general_details": "General details",
+    "discussions": "Discussions",
+    "document_review": "Document review",
+    "recipients": "Recipients",
+    "linked_documents": "Linked documents",
+    "followers": "Followers",
+    "seens": "Seens",
+    "no_more_doc": "No data"
+  },
+  "common/save": "Save",
+  "comp": {
+    "save": "Save"
+  }
+}

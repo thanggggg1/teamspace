@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Teamspace</string>
+    <string moduleConfig="true" name="CodePushDeploymentKey">7gKTZGxhvAFxQOMo_lX0JNazPkrc-lG84qXzD</string>
+    <string name="CodePushPublicKey">-----BEGIN PUBLIC KEY-----
+        MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkogRpvqdniS+TQg0Ubjg
+        3Zalp8gYNtR6eFYIBMovRievRvGasAkNhJdedpRZV7EOprp9w+24PMbqFdVchJBV
+        oiGDJ0O+8qlz4C4Jd5q4W231a7pqNuAt4jw063TOEnyd4gIR5VpNHj17eWOQ5i6T
+        EI13m5SsCeDQAMUqSUa//mJq7uzWxnFl/25YQKeYwOjWrerGrMB9lNF5oTyxYGzk
+        TsV6WKNUBVQ1XChs6RYe8GCIY4zCgSEO0qGAgjli8f1cs2yI/HZQfhXHU3RUdir5
+        ce15UQCCT9Clmv8UjFkIkV/ElLhgYQRdtTWPUi80/cP27SPqo8uXsYxCv/Lzwlg5
+        DQIDAQAB
+        -----END PUBLIC KEY-----
+    </string>
+    <string name="appCenterCrashes_whenToSendCrashes" moduleConfig="true" translatable="false">DO_NOT_ASK_JAVASCRIPT</string>
+    <string name="appCenterAnalytics_whenToEnableAnalytics" moduleConfig="true" translatable="false">ALWAYS_SEND</string>
+</resources>

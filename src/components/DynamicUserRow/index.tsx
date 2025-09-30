@@ -1,0 +1,1 @@
+export const DYNAMIC_USER_ROW_HEIGHT = 64;

@@ -1,0 +1,30 @@
+export enum BG_TEMPLATE {
+  bg_1 = 'bg-1',
+  bg_2 = 'bg-2',
+  bg_3 = 'bg-3',
+  bg_4 = 'bg-4',
+  bg_5 = 'bg-5',
+  bg_6 = 'bg-6',
+  bg_7 = 'bg-7',
+  bg_8 = 'bg-8',
+  bg_9 = 'bg-9',
+  bg_10 = 'bg-10',
+  bg_11 = 'bg-11',
+  bg_12 = 'bg-12',
+  bg_13 = 'bg-13',
+  bg_14 = 'bg-14',
+  bg_15 = 'bg-15',
+}
+
+export enum ETypePost {
+  announcement = 'announcement',
+  event = 'events',
+  update = 'update',
+  idea = 'idea',
+  topic = 'topics',
+  poll = 'polls',
+  styled = 'styled',
+  welcome = 'welcome',
+  company_letter = 'companyletters',
+  company_core_values = 'companycorevalues',
+}
